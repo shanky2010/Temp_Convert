@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/valueInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter temperature"
+        android:inputType="numberDecimal" />
+
+    <Button
+        android:id="@+id/toFBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="C to F"
+        android:layout_marginTop="15dp"/>
+
+    <Button
+        android:id="@+id/toCBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="F to C"
+        android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:id="@+id/showResult"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Answer"
+        android:textSize="20sp"
+        android:layout_marginTop="20dp"/>
+
+</LinearLayout>
